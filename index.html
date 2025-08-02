@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <title>Cumpleaños de Fabricio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+    <link rel="icon" href="ruta-del-icono.ico" type="image/x-icon">
+    <style>
+      body {
+          font-family: Arial, sans-serif;
+          margin: 20px;
+          text-align: center; /* Centra el texto y elementos si no tienen float */
+      }
+
+      .contenedor-imagenes {
+          width: 100%;
+          overflow: hidden; /* Limpia los floats dentro del contenedor */
+          margin-bottom: 20px;
+      }
+
+      .imagen-izquierda {
+          float: left; /* Mueve la imagen a la izquierda */
+          margin-right: 20px; /* Espacio a la derecha de la imagen izquierda */
+          width: 400px; /* Ancho de la imagen, ajusta según necesidad */
+          height: auto; /* Mantiene la proporción */
+      }
+
+      .imagen-derecha {
+          float: right; /* Mueve la imagen a la derecha */
+          margin-left: 20px; /* Espacio a la izquierda de la imagen derecha */
+          width: 250px; /* Ancho de la imagen, ajusta según necesidad */
+          height: auto; /* Mantiene la proporción */
+      }
+
+      /* Estilos opcionales para una mejor visualización */
+      img {
+          max-width: 100%; /* Asegura que la imagen no exceda su contenedor */
+          height: auto;
+          display: block; /* Elimina espacio extra debajo de las imágenes */
+          border: 1px solid #ddd; /* Borde sutil para las imágenes */
+          box-shadow: 2px 2px 5px rgba(0,0,0,0.1); /* Sombra para un efecto 3D */
+      }
+
+      p {
+          clear: both; /* Asegura que el párrafo no se vea afectado por los floats anteriores */
+          margin-top: 20px;
+      }
+  </style>
+</head>
+<body>
+    <h1>
+      Sopla la vela negrito JASJS</h1>
+     <div class="glow" id="glow"></div>
+     <div id="candle">
+       <div class="stripe"></div>
+       <div class="stripe"></div>
+       <div class="stripe"></div>
+       <div class="stripe"></div>
+       <div class="stripe"></div>
+       <div id="top">
+         <div class="smoke"></div>
+         <div class="smoke"></div>
+         <div class="smoke"></div>
+         <div id="knot"></div>
+         <div class="burn" id="flame"></div>
+       </div>
+     </div>
+     <div class="contenedor-vela">
+  </div>
+  
+ 
+
+    <div class="contenedor-imagenes">
+        <img src="IMG-20250802-WA0002(1).jpg" class="imagen-izquierda">
+        <img src="Screenshot_20250802_165321_Instagram.jpg" class="imagen-derecha">
+    </div>
+
+</body>
+</html>
